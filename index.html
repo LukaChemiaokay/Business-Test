@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Hawaiian House</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body> 
+        <header>
+        <h1>Hawaiian House</h1>
+        <nav>
+            <ul>
+                <li><a href="menu.html">მენიუ</a></li>
+                <li><a href="tel:577629918">დაგვიკავშირდით</a></li>
+            </ul>
+        </nav>
+        <button id="darkToggle">🌙</button>
+
+        </header>
+        <div>
+            <img src="pic1.jpg" alt="ჰავაის ნაყინის ფოტო">
+            <img src="pic2.jpg" alt="ჰავაის ნაყინის ფოტო">
+            <img src="pic3.jpg" alt="ჰავაის ნაყინის ფოტო">
+        </div>
+        <div>
+            <h2>ყველაზე გემრიელი ნაყინი ბათუმში</h2>
+            <button><a href="menu.html">იხილეთ მენიუ</a></button>
+        </div>
+        <footer>
+            <div class="social-media">
+                <h3>დაგვიმეგოვრდით</h3>
+                <a href="www.instagram.com"><img src="instagram_icon.png" alt="ინსტაგრამის გვერდი"></a>
+                <a href="www.facebook.com"><img src="facebook_icon.png" alt="ფეისბუქის გვერდი"></a>
+                <a href="www.tiktok.com"><img src="tiktok_icon.png" alt="ტიკტოკის გვერდი"></a>
+            </div>
+            <div class="contact-info">
+                <h3>კონტაქტი</h3>
+                <p>
+                    <a href="tel:577629918">📞 +995 577629918</a>
+                </p>
+                <p>
+                    <a href="mailto:lukberidzee@gmail.com">📧lukberidzee@gmail.com</a>
+                </p>
+            </div>
+            <div>
+                <h3>მისამართი და საათები</h3>
+                <p>📍 ბათუმი თბილისის ქუჩის 3 შესახვევი</p>
+                <p>🕒 ყოველდღე 12:00 - დან 22:00 - მდე</p>
+                <a href="https://maps.app.goo.gl/R8CFPoNknzPnSaLB8" target="_blank">იხილეთ რუკაზე</a>
+
+            </div>
+            <div class="copyright">
+    <hr> <p>&copy; 2025 Hawwaian House. ყველა უფლება დაცულია.</p>
+    <a href="/privacy-policy">კონფიდენციალურობის პოლიტიკა</a>
+</div>
+        </footer>
+        <script>
+    const btn = document.getElementById("darkToggle");
+    btn.onclick = () => {
+        document.body.classList.toggle("dark");
+        btn.textContent = document.body.classList.contains("dark") ? "☀️" : "🌙";
+    };
+</script>
+
+        
+    </body>
+</html>
